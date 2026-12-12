@@ -1,0 +1,16 @@
+@prefix poiesis: <https://qualia.poiesis.org/ontology#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix ocs: <https://webizen.au/ontology/ocs#> .
+
+<https://qualia.poiesis.org/entities/memory-frond-sculpture> a poiesis:MadeWorldArtefact ;
+    dct:title "Memory Frond Cast-Bronze & Patinated Copper Kinetic Sculpture" ;
+    ocs:epistemicClass "Empirical" ;
+    poiesis:hasPlantingSocket <https://qualia.poiesis.org/entities/memory-frond-sculpture#socket-planting-aref> ;
+    poiesis:hasStockingSocket <https://qualia.poiesis.org/entities/memory-frond-sculpture#socket-stocking-aref> ;
+    poiesis:hasSocket <https://qualia.poiesis.org/entities/memory-frond-sculpture#socket_entry_or_mount> ;
+    poiesis:hasSocket <https://qualia.poiesis.org/entities/memory-frond-sculpture#socket_provenance_plaque> ;
+    poiesis:curbMassKg "980.0"^^xsd:decimal ;
+    poiesis:groundContact "plinth_or_tyre_y_0" ;
+    poiesis:epochFrom 2013 ;
+    poiesis:epochTo 2026 .
